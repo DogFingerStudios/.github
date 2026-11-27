@@ -13,10 +13,10 @@ Welcome to the official GitHub account of **Dog Finger Studios**! We are a a cre
 A survival narrative game set during a the siege of a remote island where players guide a family patriarch through moral dilemmas and scarce resources to evacuate the island of Saint Aveline.
 <br/>**Tags:** Unity 🎮 | C# 💻 | Python 🐍
 
-### [saintaveline-intent-model](https://github.com/DogFingerStudios/saintaveline-intent-model) 📦
+### [lostsignal](https://github.com/DogFingerStudios/LostSignal) 📦
 
-Intent model for NPC interactions in Saint Aveline game.
-<br/>**Tags:** Python 🐍 | Machine Learning 🤖
+A cozy exploration game where you roam [Yanorra](https://yanorra.world/) as a field technician, repairing relay stations to keep the [Horizon Chain](https://yanorra.world/wiki/Horizon_Chain) network running.
+<br/>**Tags:** Unity 🎮 | C# 💻 | QGIS 🗺
 
 ### [ttvg](https://github.com/DogFingerStudios/yanorra) 🌍
 
